@@ -113,7 +113,7 @@ const Navbar = () => {
           {/* CTA Button */}
           <div className="hidden md:flex items-center gap-4">
             <motion.a
-              href=""
+              href="https://forms.gle/Mrr9FS2MSEXJ3jTeA"
               className="px-6 py-2.5 rounded-full bg-gradient-to-r from-blue-600 to-blue-500 text-white text-sm font-semibold shadow-lg shadow-blue-500/25 hover:shadow-blue-500/40 transition-all duration-300"
               whileHover={{ scale: 1.05, y: -2 }}
               whileTap={{ scale: 0.95 }}
@@ -228,9 +228,9 @@ const Hero = () => {
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-6"
             >
               <span className="flex h-2 w-2 rounded-full bg-green-400 animate-pulse" />
-                <span className="text-sm font-medium text-slate-300">
-                  Registration is FREE
-                </span>
+              <span className="text-sm font-medium text-slate-300">
+                Registration is FREE
+              </span>
             </motion.div>
 
             {/* Main Headline */}
@@ -259,7 +259,7 @@ const Hero = () => {
               className="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start"
             >
               <motion.a
-                href="#register"
+                href="https://forms.gle/Mrr9FS2MSEXJ3jTeA"
                 className="group relative px-8 py-4 rounded-full bg-gradient-to-r from-blue-600 to-blue-500 text-white font-semibold text-lg shadow-xl shadow-blue-500/30 overflow-hidden"
                 whileHover={{ scale: 1.05, y: -3 }}
                 whileTap={{ scale: 0.95 }}
@@ -332,7 +332,7 @@ const Hero = () => {
                     <h3 className="text-xl font-bold text-white">
                       Tech Scholarship
                     </h3>
-                    <p className="text-sm text-slate-400">2025 Cohort</p>
+                    <p className="text-sm text-slate-400">2026 Cohort</p>
                   </div>
                 </div>
 
@@ -951,7 +951,8 @@ const Pricing = () => {
             variants={fadeInUp}
             className="text-lg text-slate-400 max-w-2xl mx-auto"
           >
-            Premium tech education at a fraction of the cost. This scholarship makes world-class training accessible to everyone.
+            Premium tech education at a fraction of the cost. This scholarship
+            makes world-class training accessible to everyone.
           </motion.p>
         </motion.div>
 
@@ -974,19 +975,29 @@ const Pricing = () => {
             <div className="grid md:grid-cols-2 gap-12">
               {/* Left - Pricing */}
               <div>
-                <h3 className="text-2xl font-bold text-white mb-2">Complete Scholarship Package</h3>
-                <p className="text-slate-400 mb-6">Access to all 6 programs + mentorship + certification</p>
+                <h3 className="text-2xl font-bold text-white mb-2">
+                  Complete Scholarship Package
+                </h3>
+                <p className="text-slate-400 mb-6">
+                  Access to all 6 programs + mentorship + certification
+                </p>
 
                 <div className="mb-8">
                   <div className="flex items-baseline gap-3 mb-2">
-                    <span className="text-5xl md:text-6xl font-bold text-white">₦10,000</span>
-                    <span className="text-xl text-slate-500 line-through">₦100,000</span>
+                    <span className="text-5xl md:text-6xl font-bold text-white">
+                      ₦10,000
+                    </span>
+                    <span className="text-xl text-slate-500 line-through">
+                      ₦100,000
+                    </span>
                   </div>
-                  <p className="text-sm text-slate-400">One-time payment • Lifetime access</p>
+                  <p className="text-sm text-slate-400">
+                    One-time payment • Lifetime access
+                  </p>
                 </div>
 
                 <motion.a
-                  href="#register"
+                  href="https://forms.gle/Mrr9FS2MSEXJ3jTeA"
                   className="block w-full text-center px-8 py-4 rounded-full bg-gradient-to-r from-blue-600 to-blue-500 text-white font-bold text-lg shadow-xl shadow-blue-500/30 hover:shadow-blue-500/50 transition-all duration-300"
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
@@ -1001,17 +1012,19 @@ const Pricing = () => {
 
               {/* Right - Features */}
               <div>
-                <p className="font-semibold text-white mb-4">What&apos;s included:</p>
+                <p className="font-semibold text-white mb-4">
+                  What&apos;s included:
+                </p>
                 <ul className="space-y-3">
                   {[
-                    'Access to all 6 tech programs',
-                    'Weekly live mentorship sessions',
-                    'Industry-recognized certificate',
-                    'Lifetime course access',
-                    'Private community membership',
-                    'Job placement assistance',
-                    'Portfolio review & feedback',
-                    'Resume & interview preparation',
+                    "Access to all 6 tech programs",
+                    "Weekly live mentorship sessions",
+                    "Industry-recognized certificate",
+                    "Lifetime course access",
+                    "Private community membership",
+                    "Job placement assistance",
+                    "Portfolio review & feedback",
+                    "Resume & interview preparation",
                   ].map((feature, idx) => (
                     <li key={idx} className="flex items-center gap-3">
                       <div className="w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center flex-shrink-0">
@@ -1030,8 +1043,12 @@ const Pricing = () => {
                 <CheckCircle2 className="w-6 h-6 text-green-400" />
               </div>
               <div>
-                <p className="font-semibold text-white">30-Day Money-Back Guarantee</p>
-                <p className="text-sm text-slate-400">Not satisfied? Get a full refund, no questions asked.</p>
+                <p className="font-semibold text-white">
+                  30-Day Money-Back Guarantee
+                </p>
+                <p className="text-sm text-slate-400">
+                  Not satisfied? Get a full refund, no questions asked.
+                </p>
               </div>
             </div>
           </div>
@@ -1151,7 +1168,7 @@ const CTA = () => {
     <section id="register" className="py-24 relative overflow-hidden">
       {/* Background */}
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-blue-500/5 to-transparent" />
-      
+
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <motion.div
           initial={{ opacity: 0, y: 40 }}
@@ -1179,13 +1196,14 @@ const CTA = () => {
               Ready to Build Your <span className="gradient-text">Future?</span>
             </h2>
             <p className="text-lg text-slate-400 max-w-2xl mx-auto mb-8">
-              Join thousands of students who have transformed their careers through the Adspire Tech Scholarship. 
-              Your journey to becoming a tech professional starts now.
+              Join thousands of students who have transformed their careers
+              through the Adspire Tech Scholarship. Your journey to becoming a
+              tech professional starts now.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <motion.a
-                href="https://adspiredigital.com/scholarship"
+                href="https://forms.gle/Mrr9FS2MSEXJ3jTeA"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group px-8 py-4 rounded-full bg-gradient-to-r from-blue-600 to-blue-500 text-white font-bold text-lg shadow-xl shadow-blue-500/30 hover:shadow-blue-500/50 transition-all duration-300 flex items-center gap-2"
